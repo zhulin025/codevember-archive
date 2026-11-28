@@ -1051,6 +1051,70 @@
       "url": "https://gregpuzzles1.github.io/codevember-2026/26/",
       "source": "https://github.com/gregpuzzles1/codevember-2026/tree/main/26",
       "image": "https://gregpuzzles1.github.io/codevember-2026/26/social-preview.png"
+    },
+    {
+      "creator": "spite",
+      "title": "Burrow",
+      "url": "https://spite.github.io/codevember-2026/27/",
+      "source": "https://x.com/thespite/status/2126366790448001359",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126365315177074688/img/5Le5ZFV-mZEI811L.jpg?name=large",
+      "day": 27
+    },
+    {
+      "creator": "adam",
+      "title": "Burrow",
+      "url": "https://adamwebsite.com/codevember/27-burrow/",
+      "source": "https://x.com/ajc_builds/status/2126554238872334519",
+      "image": "https://adamwebsite.com/codevember/share/27-burrow.jpg",
+      "day": 27
+    },
+    {
+      "creator": "karim",
+      "title": "Breaking Light",
+      "url": "https://karimbeyrouti.github.io/codevember/26/28/",
+      "source": "https://x.com/KarimBeyrouti/status/2126647205310181754",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126647031984758784/img/QNVwYsAuMUoUnaiy.jpg?name=large",
+      "theme": "Breaking Light"
+    },
+    {
+      "creator": "theo",
+      "title": "Anamorph",
+      "url": "https://ttillberg.github.io/codevember-2026/26/",
+      "source": "https://x.com/theo_t/status/2126356639402123399",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126355945567531008/img/-cZ4QIPoqedEMtGS.jpg?name=large",
+      "day": 26
+    },
+    {
+      "creator": "theo",
+      "title": "Burrow",
+      "url": "https://ttillberg.github.io/codevember-2026/27/",
+      "source": "https://x.com/theo_t/status/2126515030761832713",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126514738431483904/img/ZK5nsBlYw0qTeuXn.jpg?name=large",
+      "day": 27
+    },
+    {
+      "creator": "greg",
+      "day": 27,
+      "title": "Beneath the Prairie",
+      "url": "https://gregpuzzles1.github.io/codevember-2026/27/",
+      "source": "https://github.com/gregpuzzles1/codevember-2026/tree/main/27",
+      "image": "https://gregpuzzles1.github.io/codevember-2026/27/social-preview.png"
+    },
+    {
+      "creator": "raimon",
+      "title": "27 — Aurora",
+      "theme": "Aurora",
+      "url": "https://blog.rafols.org/vibecodevember26/27.html",
+      "source": "https://blog.rafols.org/vibecodevember26/",
+      "image": "https://blog.rafols.org/vibecodevember26/videos/27.jpg"
+    },
+    {
+      "creator": "lars",
+      "day": 21,
+      "title": "Bolt — Va, pensiero",
+      "url": "https://larsberg.github.io/2026-codevember-21-bolt/",
+      "source": "https://github.com/larsberg/2026-codevember-21-bolt",
+      "image": "https://raw.githubusercontent.com/larsberg/2026-codevember-21-bolt/main/previews/chorus-choreography.jpg"
     }
   ],
   "creators": {

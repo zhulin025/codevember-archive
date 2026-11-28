@@ -2566,6 +2566,14 @@
       "image": "https://adamwebsite.com/codevember/share/21-bolt.jpg"
     },
     {
+      "creator": "akella",
+      "title": "Bolt",
+      "url": "https://akella.github.io/codevember-2026/21/",
+      "source": "https://akella.github.io/codevember-2026/",
+      "day": 21,
+      "image": "https://akella.github.io/codevember-2026/21/cover.jpg"
+    },
+    {
       "creator": "vipin",
       "title": "Bolt",
       "url": "https://codevember-26.vercel.app/days/21-bolt/",
@@ -2596,6 +2604,14 @@
       "source": "https://codevember.vercel.app/",
       "day": 21,
       "image": "https://codevember.vercel.app/thumbs/021.jpg"
+    },
+    {
+      "creator": "lars",
+      "title": "Bolt — Va, pensiero",
+      "url": "https://larsberg.github.io/2026-codevember-21-bolt/",
+      "source": "https://github.com/larsberg/2026-codevember-21-bolt",
+      "day": 21,
+      "image": "https://raw.githubusercontent.com/larsberg/2026-codevember-21-bolt/main/previews/chorus-choreography.jpg"
     },
     {
       "creator": "gregory",
@@ -2934,6 +2950,14 @@
       "image": "https://adamwebsite.com/codevember/share/26-anamorph.jpg"
     },
     {
+      "creator": "theo",
+      "title": "Anamorph",
+      "url": "https://ttillberg.github.io/codevember-2026/26/",
+      "source": "https://x.com/theo_t/status/2126356639402123399",
+      "day": 26,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126355945567531008/img/-cZ4QIPoqedEMtGS.jpg?name=large"
+    },
+    {
       "creator": "andrew",
       "title": "Anamorph",
       "url": "https://codevember-2026.vercel.app/26-anamorph/",
@@ -2966,6 +2990,30 @@
       "image": "https://pbs.twimg.com/amplify_video_thumb/2126009743659450368/img/3gWHQVYLCW4uWaIc.jpg?name=large"
     },
     {
+      "creator": "spite",
+      "title": "Burrow",
+      "url": "https://spite.github.io/codevember-2026/27/",
+      "source": "https://x.com/thespite/status/2126366790448001359",
+      "day": 27,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126365315177074688/img/5Le5ZFV-mZEI811L.jpg?name=large"
+    },
+    {
+      "creator": "adam",
+      "title": "Burrow",
+      "url": "https://adamwebsite.com/codevember/27-burrow/",
+      "source": "https://x.com/ajc_builds/status/2126554238872334519",
+      "day": 27,
+      "image": "https://adamwebsite.com/codevember/share/27-burrow.jpg"
+    },
+    {
+      "creator": "theo",
+      "title": "Burrow",
+      "url": "https://ttillberg.github.io/codevember-2026/27/",
+      "source": "https://x.com/theo_t/status/2126515030761832713",
+      "day": 27,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126514738431483904/img/ZK5nsBlYw0qTeuXn.jpg?name=large"
+    },
+    {
       "creator": "andrew",
       "title": "Burrow",
       "url": "https://codevember-2026.vercel.app/27-burrow/",
@@ -2980,6 +3028,14 @@
       "source": "https://drschizzo.github.io/Codevember/",
       "day": 27,
       "image": "https://drschizzo.github.io/Codevember/home/burrow-scene.jpg"
+    },
+    {
+      "creator": "greg",
+      "title": "Beneath the Prairie",
+      "url": "https://gregpuzzles1.github.io/codevember-2026/27/",
+      "source": "https://github.com/gregpuzzles1/codevember-2026/tree/main/27",
+      "day": 27,
+      "image": "https://gregpuzzles1.github.io/codevember-2026/27/social-preview.png"
     },
     {
       "creator": "pwd",
@@ -3004,6 +3060,14 @@
       "source": "https://drschizzo.github.io/Codevember/",
       "day": 28,
       "image": "https://drschizzo.github.io/Codevember/home/hive-scene.jpg"
+    },
+    {
+      "creator": "pwd",
+      "title": "Hive",
+      "url": "https://dasprinzip.com/codevember2026/28-hive.html",
+      "source": "https://x.com/_pwd_/status/2126663452806578276",
+      "day": 28,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126660093999456256/img/rOHHmGoBtaJ9QFTV.jpg?name=large"
     },
     {
       "creator": "andrew",
@@ -3108,6 +3172,14 @@
       "source": "https://karimbeyrouti.github.io/rainforest/codevember.html",
       "theme": "Bonsai in the clouds",
       "image": "https://karimbeyrouti.github.io/codevember/assets/card-BE73CphL.webp"
+    },
+    {
+      "creator": "karim",
+      "title": "Breaking Light",
+      "url": "https://karimbeyrouti.github.io/codevember/26/28/",
+      "source": "https://x.com/KarimBeyrouti/status/2126647205310181754",
+      "theme": "Breaking Light",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126647031984758784/img/QNVwYsAuMUoUnaiy.jpg?name=large"
     },
     {
       "creator": "karim",
@@ -3423,6 +3495,14 @@
     },
     {
       "creator": "raimon",
+      "title": "27 — Aurora",
+      "url": "https://blog.rafols.org/vibecodevember26/27.html",
+      "source": "https://blog.rafols.org/vibecodevember26/",
+      "theme": "Aurora",
+      "image": "https://blog.rafols.org/vibecodevember26/videos/27.jpg"
+    },
+    {
+      "creator": "raimon",
       "title": "Aftershock",
       "url": "https://blog.rafols.org/vibecodevember26/02.html",
       "source": "https://x.com/rrafols/status/2126088183616241904",
@@ -3439,15 +3519,14 @@
     }
   ],
   "dailyUpdates": {
-    "date": "2026-11-27",
+    "date": "2026-11-28",
     "themes": [
-      "18",
-      "22",
-      "25",
+      "21",
       "26",
       "27",
+      "28",
       "free"
     ]
   },
-  "updated": "2026-11-27"
+  "updated": "2026-11-28"
 }
