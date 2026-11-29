@@ -1115,6 +1115,70 @@
       "url": "https://larsberg.github.io/2026-codevember-21-bolt/",
       "source": "https://github.com/larsberg/2026-codevember-21-bolt",
       "image": "https://raw.githubusercontent.com/larsberg/2026-codevember-21-bolt/main/previews/chorus-choreography.jpg"
+    },
+    {
+      "creator": "spite",
+      "title": "Hive",
+      "url": "https://spite.github.io/codevember-2026/28/",
+      "source": "https://x.com/thespite/status/2126757386300150062",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126755558870986752/img/CgUZWiVekOGUn00f.jpg?name=large",
+      "day": 28
+    },
+    {
+      "creator": "adam",
+      "title": "Hive",
+      "url": "https://adamwebsite.com/codevember/28-hive/",
+      "source": "https://x.com/ajc_builds/status/2126760474314412118",
+      "image": "https://adamwebsite.com/codevember/share/28-hive.jpg",
+      "day": 28
+    },
+    {
+      "creator": "karim",
+      "title": "Tethered Spires",
+      "url": "https://karimbeyrouti.github.io/codevember/26/29/",
+      "source": "https://x.com/KarimBeyrouti/status/2126919737632289048",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126919570740920320/img/j5JUZemVG1QrvtnO.jpg?name=large",
+      "theme": "Tethered Spires"
+    },
+    {
+      "creator": "raimon",
+      "title": "28 — Thin ice",
+      "url": "https://blog.rafols.org/vibecodevember26/28.html",
+      "source": "https://x.com/rrafols/status/2126810016866791478",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126809991604518912/img/FI1B_HhY-f38YTBX.jpg?name=large",
+      "theme": "Thin ice"
+    },
+    {
+      "creator": "raimon",
+      "title": "29 — Merger",
+      "url": "https://blog.rafols.org/vibecodevember26/29.html",
+      "source": "https://x.com/rrafols/status/2126940626029797705",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126940561718280192/img/K97a_7JZ20zEAYMx.jpg?name=large",
+      "theme": "Merger"
+    },
+    {
+      "creator": "lars",
+      "title": "Cocoon",
+      "url": "https://larsberg.github.io/2026-codevember-20-cocoon/",
+      "source": "https://x.com/laserberg/status/2126731212861628798",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126728760703561728/img/MQyRmQCb-Ps8KsQP.jpg?name=large",
+      "day": 20
+    },
+    {
+      "creator": "lars",
+      "title": "Echo",
+      "url": "https://larsberg.github.io/2026-codevember-22-echo/",
+      "source": "https://x.com/laserberg/status/2126734357318471822",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126734152040878080/img/yS44ySVqT8OZ4vWV.jpg?name=large",
+      "day": 22
+    },
+    {
+      "creator": "lars",
+      "title": "Magma — Puddles",
+      "url": "https://larsberg.github.io/2026-codevember-23-magma/",
+      "source": "https://x.com/laserberg/status/2126734814934176148",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2126734520695021568/img/T1dJ9maECPA4hmld.jpg?name=large",
+      "day": 23
     }
   ],
   "creators": {
