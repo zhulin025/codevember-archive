@@ -1179,6 +1179,118 @@
       "source": "https://x.com/laserberg/status/2126734814934176148",
       "image": "https://pbs.twimg.com/amplify_video_thumb/2126734520695021568/img/T1dJ9maECPA4hmld.jpg?name=large",
       "day": 23
+    },
+    {
+      "creator": "spite",
+      "title": "Portal",
+      "url": "https://spite.github.io/codevember-2026/29/",
+      "source": "https://x.com/thespite/status/2127180841553924135",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127178699019636736/img/KZv_RpJE7CHV78aQ.jpg?name=large",
+      "day": 29
+    },
+    {
+      "creator": "adam",
+      "title": "Portal",
+      "url": "https://adamwebsite.com/codevember/29-portal/",
+      "source": "https://x.com/ajc_builds/status/2127181935915241910",
+      "image": "https://adamwebsite.com/codevember/share/29-portal.jpg",
+      "day": 29
+    },
+    {
+      "creator": "diego",
+      "title": "Pixels eruption",
+      "url": "https://diegomarcos.com/vibecodevember/magma/",
+      "source": "https://x.com/dmarcos/status/2127118546178281858",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127118264308289536/img/abBBJHq6JIa4q7dX.jpg?name=large",
+      "day": 23
+    },
+    {
+      "creator": "diego",
+      "title": "Empty nest",
+      "url": "https://diegomarcos.com/vibecodevember/nest/",
+      "source": "https://x.com/dmarcos/status/2127153056739729909",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127152554391793664/img/-eI_pnDHQEooVBNn.jpg?name=large",
+      "day": 24
+    },
+    {
+      "creator": "tino",
+      "title": "Nest Mode",
+      "url": "https://x.com/tinotibaldo/status/2127041928197734696",
+      "source": "https://x.com/tinotibaldo/status/2127041928197734696",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127041694524706817/img/z6Lk9D5Q8pWaRVi1.jpg?name=large",
+      "day": 24
+    },
+    {
+      "creator": "tino",
+      "title": "Veil and Plastic Veil",
+      "url": "https://x.com/tinotibaldo/status/2127052972014129242",
+      "source": "https://x.com/tinotibaldo/status/2127052972014129242",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127052492911316992/img/lZGMczjB5jpKC_BT.jpg?name=large",
+      "day": 25
+    },
+    {
+      "creator": "raimon",
+      "title": "30 — Konstruct",
+      "url": "https://blog.rafols.org/vibecodevember26/30.html",
+      "source": "https://x.com/rrafols/status/2127194987595026695",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127194884901683201/img/eRb2uBovj8XN3s2q.jpg?name=large",
+      "theme": "Konstruct"
+    },
+    {
+      "creator": "lars",
+      "title": "Nest — Nested Transforms",
+      "url": "https://larsberg.github.io/2026-codevember-24-nest/",
+      "source": "https://x.com/laserberg/status/2127280428692156888",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127280378540879873/img/eWewXHWz5t5FCaiL.jpg?name=large",
+      "day": 24
+    },
+    {
+      "creator": "lars",
+      "title": "Veil",
+      "url": "https://larsberg.github.io/2026-codevember-25-veil/",
+      "source": "https://x.com/laserberg/status/2127281302856462373",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127281235122704384/img/ylfsKPIbBec4fLku.jpg?name=large",
+      "day": 25
+    },
+    {
+      "creator": "lars",
+      "title": "Anamorph",
+      "url": "https://larsberg.github.io/2026-codevember-26-anamorph/",
+      "source": "https://x.com/laserberg/status/2127295582306013218",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127295468438708224/img/eQk4rakJ0WXMQOUz.jpg?name=large",
+      "day": 26
+    },
+    {
+      "creator": "lars",
+      "title": "Burrow — Gummy Worm",
+      "url": "https://larsberg.github.io/2026-codevember-27-burrow/",
+      "source": "https://x.com/laserberg/status/2127308024763007257",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127307807397462016/img/MMbTjVN6z_fFibFr.jpg?name=large",
+      "day": 27
+    },
+    {
+      "creator": "greg",
+      "day": 29,
+      "title": "Portal Pulse",
+      "url": "https://gregpuzzles1.github.io/codevember-2026/29/",
+      "source": "https://github.com/gregpuzzles1/codevember-2026/tree/main/29",
+      "image": "https://gregpuzzles1.github.io/codevember-2026/29/social-preview.png"
+    },
+    {
+      "creator": "greg",
+      "day": 30,
+      "title": "Dissolve",
+      "url": "https://gregpuzzles1.github.io/codevember-2026/30/",
+      "source": "https://github.com/gregpuzzles1/codevember-2026/tree/main/30",
+      "image": "https://gregpuzzles1.github.io/codevember-2026/30/social-preview.png"
+    },
+    {
+      "creator": "karim",
+      "title": "Light Table",
+      "theme": "Light Table",
+      "url": "https://karimbeyrouti.github.io/codevember/26/30/",
+      "source": "https://karimbeyrouti.github.io/codevember/",
+      "image": "https://karimbeyrouti.github.io/codevember/assets/card-B2j2uMLE.webp"
     }
   ],
   "creators": {
