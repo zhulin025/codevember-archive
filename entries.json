@@ -1291,6 +1291,38 @@
       "url": "https://karimbeyrouti.github.io/codevember/26/30/",
       "source": "https://karimbeyrouti.github.io/codevember/",
       "image": "https://karimbeyrouti.github.io/codevember/assets/card-B2j2uMLE.webp"
+    },
+    {
+      "creator": "spite",
+      "title": "Dissolve",
+      "url": "https://spite.github.io/codevember-2026/30/",
+      "source": "https://x.com/thespite/status/2127530006826127604",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127529235447263234/img/eMjCnO4GKaHmaAzt.jpg?name=large",
+      "day": 30
+    },
+    {
+      "creator": "adam",
+      "title": "Dissolve",
+      "url": "https://adamwebsite.com/codevember/30-dissolve/",
+      "source": "https://x.com/ajc_builds/status/2127568989387977179",
+      "image": "https://adamwebsite.com/codevember/share/30-dissolve.jpg",
+      "day": 30
+    },
+    {
+      "creator": "karim",
+      "title": "Fractal Jewels",
+      "url": "https://karimbeyrouti.github.io/26/11/30/fractal-jewels",
+      "source": "https://x.com/KarimBeyrouti/status/2127453317886296527",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127452883192827904/img/rE5JLm_q95LisAkT.jpg?name=large",
+      "theme": "Fractal Jewels"
+    },
+    {
+      "creator": "zirko",
+      "title": "Three.js Renders",
+      "theme": "Renders",
+      "url": "https://x.com/ZirkoMirko/status/2123151907015594294",
+      "source": "https://x.com/ZirkoMirko/status/2123151907015594294",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2123151860920201216/img/B1FxVDm8ov-KRP9F.jpg?name=large"
     }
   ],
   "creators": {
@@ -1340,6 +1372,11 @@
       "name": "Raimon Ràfols",
       "handle": "rrafols",
       "url": "https://blog.rafols.org/vibecodevember26/"
+    },
+    "zirko": {
+      "name": "Zirko Mirko",
+      "handle": "ZirkoMirko",
+      "url": "https://x.com/ZirkoMirko"
     }
   }
 }

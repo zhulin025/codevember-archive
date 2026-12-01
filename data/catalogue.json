@@ -188,6 +188,11 @@
       "name": "Raimon Ràfols",
       "handle": "rrafols",
       "url": "https://blog.rafols.org/vibecodevember26/"
+    },
+    "zirko": {
+      "name": "Zirko Mirko",
+      "handle": "ZirkoMirko",
+      "url": "https://x.com/ZirkoMirko"
     }
   },
   "works": [
@@ -492,7 +497,8 @@
       "title": "Melt",
       "url": "https://ttillberg.github.io/codevember-2026/03/",
       "source": "https://ttillberg.github.io/codevember-2026/",
-      "day": 3
+      "day": 3,
+      "image": "https://ttillberg.github.io/codevember-2026/03/screengrab.png"
     },
     {
       "creator": "vipin",
@@ -1330,7 +1336,7 @@
       "creator": "gregory",
       "title": "Caustic",
       "url": "https://grgrdvrt.com/works/codevember-2026/10_caustics/",
-      "source": "https://x.com/grgrdvrt/status/2120434116651041190",
+      "source": "https://grgrdvrt.com/works/codevember-2026/",
       "day": 10,
       "image": "https://pbs.twimg.com/media/HW1K1BfWgAA2rFT.jpg?name=large"
     },
@@ -2774,6 +2780,14 @@
       "image": "https://adamwebsite.com/codevember/share/23-magma.jpg"
     },
     {
+      "creator": "akella",
+      "title": "Magma",
+      "url": "https://akella.github.io/codevember-2026/23/",
+      "source": "https://akella.github.io/codevember-2026/",
+      "day": 23,
+      "image": "https://akella.github.io/codevember-2026/23/cover.jpg"
+    },
+    {
       "creator": "vipin",
       "title": "Magma",
       "url": "https://codevember-26.vercel.app/days/23-magma/",
@@ -3158,6 +3172,14 @@
       "image": "https://adamwebsite.com/codevember/share/28-hive.jpg"
     },
     {
+      "creator": "theo",
+      "title": "Hive",
+      "url": "https://ttillberg.github.io/codevember-2026/28/",
+      "source": "https://ttillberg.github.io/codevember-2026/",
+      "day": 28,
+      "image": "https://ttillberg.github.io/codevember-2026/28/screengrab.png"
+    },
+    {
       "creator": "andrew",
       "title": "Hive",
       "url": "https://codevember-2026.vercel.app/28-hive/",
@@ -3206,6 +3228,14 @@
       "image": "https://adamwebsite.com/codevember/share/29-portal.jpg"
     },
     {
+      "creator": "theo",
+      "title": "Portal",
+      "url": "https://ttillberg.github.io/codevember-2026/29/",
+      "source": "https://ttillberg.github.io/codevember-2026/",
+      "day": 29,
+      "image": "https://ttillberg.github.io/codevember-2026/29/screengrab.png"
+    },
+    {
       "creator": "andrew",
       "title": "Portal",
       "url": "https://codevember-2026.vercel.app/29-portal/",
@@ -3228,6 +3258,22 @@
       "source": "https://x.com/_pwd_/status/2127023182364184644",
       "day": 29,
       "image": "https://pbs.twimg.com/amplify_video_thumb/2127022259751596032/img/fWQ2Hz1DWOAIS3na.jpg?name=large"
+    },
+    {
+      "creator": "spite",
+      "title": "Dissolve",
+      "url": "https://spite.github.io/codevember-2026/30/",
+      "source": "https://x.com/thespite/status/2127530006826127604",
+      "day": 30,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127529235447263234/img/eMjCnO4GKaHmaAzt.jpg?name=large"
+    },
+    {
+      "creator": "adam",
+      "title": "Dissolve",
+      "url": "https://adamwebsite.com/codevember/30-dissolve/",
+      "source": "https://x.com/ajc_builds/status/2127568989387977179",
+      "day": 30,
+      "image": "https://adamwebsite.com/codevember/share/30-dissolve.jpg"
     },
     {
       "creator": "andrew",
@@ -3356,6 +3402,14 @@
       "source": "https://karimbeyrouti.github.io/rainforest/codevember.html",
       "theme": "Cloud flight",
       "image": "https://karimbeyrouti.github.io/codevember/assets/card-CHENVCl2.webp"
+    },
+    {
+      "creator": "karim",
+      "title": "Fractal Jewels",
+      "url": "https://karimbeyrouti.github.io/26/11/30/fractal-jewels",
+      "source": "https://x.com/KarimBeyrouti/status/2127453317886296527",
+      "theme": "Fractal Jewels",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127452883192827904/img/rE5JLm_q95LisAkT.jpg?name=large"
     },
     {
       "creator": "karim",
@@ -3724,21 +3778,25 @@
       "source": "https://x.com/rrafols/status/2126082811035595128",
       "theme": "Corona",
       "image": "https://pbs.twimg.com/amplify_video_thumb/2126080263067254784/img/jmTjUYGKjNSzMi7p.jpg?name=large"
+    },
+    {
+      "creator": "zirko",
+      "title": "Three.js Renders",
+      "url": "https://x.com/ZirkoMirko/status/2123151907015594294",
+      "source": "https://x.com/ZirkoMirko/status/2123151907015594294",
+      "theme": "Renders",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2123151860920201216/img/B1FxVDm8ov-KRP9F.jpg?name=large"
     }
   ],
   "dailyUpdates": {
-    "date": "2026-11-30",
+    "date": "2026-12-01",
     "themes": [
       "23",
-      "24",
-      "25",
-      "26",
-      "27",
       "28",
       "29",
       "30",
       "free"
     ]
   },
-  "updated": "2026-11-30"
+  "updated": "2026-12-01"
 }
