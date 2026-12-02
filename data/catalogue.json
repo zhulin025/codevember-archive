@@ -1000,7 +1000,7 @@
       "creator": "gregory",
       "title": "Hollow",
       "url": "https://grgrdvrt.com/works/codevember-2026/07_hollow/",
-      "source": "https://x.com/grgrdvrt/status/2120529651890057698",
+      "source": "https://grgrdvrt.com/works/codevember-2026/",
       "day": 7,
       "image": "https://pbs.twimg.com/amplify_video_thumb/2120529146417717248/img/6cj7RUMc0hl5WpmM.jpg?name=large"
     },
@@ -2364,6 +2364,14 @@
       "image": "./covers/pendulum-pour.jpg"
     },
     {
+      "creator": "mrdoob",
+      "title": "Erosion",
+      "url": "https://mrdoob.github.io/codevember-2026/19/",
+      "source": "https://x.com/mrdoob/status/2128036578539003929",
+      "day": 19,
+      "image": "https://mrdoob.github.io/codevember-2026/19/preview.webp"
+    },
+    {
       "creator": "spite",
       "title": "Erosion",
       "url": "https://spite.github.io/codevember-2026/19/",
@@ -2884,6 +2892,14 @@
       "image": "https://ttillberg.github.io/codevember-2026/24/screengrab.png"
     },
     {
+      "creator": "vipin",
+      "title": "Nest",
+      "url": "https://codevember-26.vercel.app/days/24-nest/",
+      "source": "https://codevember-26.vercel.app/",
+      "day": 24,
+      "image": "https://codevember-26.vercel.app/thumbs/24.jpg"
+    },
+    {
       "creator": "andrew",
       "title": "Nest",
       "url": "https://codevember-2026.vercel.app/24-nest/",
@@ -2972,6 +2988,14 @@
       "image": "https://adamwebsite.com/codevember/share/25-veil.jpg"
     },
     {
+      "creator": "vipin",
+      "title": "Veil",
+      "url": "https://codevember-26.vercel.app/days/25-veil/",
+      "source": "https://codevember-26.vercel.app/",
+      "day": 25,
+      "image": "https://codevember-26.vercel.app/thumbs/25.jpg"
+    },
+    {
       "creator": "andrew",
       "title": "Veil",
       "url": "https://codevember-2026.vercel.app/25-veil/",
@@ -3052,6 +3076,14 @@
       "image": "https://pbs.twimg.com/amplify_video_thumb/2126355945567531008/img/-cZ4QIPoqedEMtGS.jpg?name=large"
     },
     {
+      "creator": "vipin",
+      "title": "Anamorph",
+      "url": "https://codevember-26.vercel.app/days/26-anamorph/",
+      "source": "https://codevember-26.vercel.app/",
+      "day": 26,
+      "image": "https://codevember-26.vercel.app/thumbs/26.jpg"
+    },
+    {
       "creator": "andrew",
       "title": "Anamorph",
       "url": "https://codevember-2026.vercel.app/26-anamorph/",
@@ -3114,6 +3146,14 @@
       "source": "https://x.com/theo_t/status/2126515030761832713",
       "day": 27,
       "image": "https://pbs.twimg.com/amplify_video_thumb/2126514738431483904/img/ZK5nsBlYw0qTeuXn.jpg?name=large"
+    },
+    {
+      "creator": "vipin",
+      "title": "Burrow",
+      "url": "https://codevember-26.vercel.app/days/27-burrow/",
+      "source": "https://codevember-26.vercel.app/",
+      "day": 27,
+      "image": "https://codevember-26.vercel.app/thumbs/27.jpg"
     },
     {
       "creator": "andrew",
@@ -3204,6 +3244,14 @@
       "image": "https://codevember.vercel.app/thumbs/028.jpg"
     },
     {
+      "creator": "lars",
+      "title": "Hive",
+      "url": "https://larsberg.github.io/2026-codevember-28-hive/",
+      "source": "https://x.com/laserberg/status/2127791804154015780",
+      "day": 28,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127791261079781376/img/GZLieMhq1_mMm8DC.jpg?name=large"
+    },
+    {
       "creator": "pwd",
       "title": "Hive",
       "url": "https://dasprinzip.com/codevember2026/28-hive.html",
@@ -3244,12 +3292,36 @@
       "image": "https://raw.githubusercontent.com/AndrewVoirol/codevember-2026/HEAD/screenshots/day-29-portal-initial.png"
     },
     {
+      "creator": "drschizzo",
+      "title": "Ici, ailleurs",
+      "url": "https://drschizzo.github.io/Codevember/portal/",
+      "source": "https://drschizzo.github.io/Codevember/",
+      "day": 29,
+      "image": "https://drschizzo.github.io/Codevember/home/portal-scene.jpg"
+    },
+    {
+      "creator": "lars",
+      "title": "Portal",
+      "url": "https://larsberg.github.io/2026-codevember-29-portal/",
+      "source": "https://x.com/laserberg/status/2127856344589910161",
+      "day": 29,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127856287425708033/img/3w86mtrogKImpEZE.jpg?name=large"
+    },
+    {
       "creator": "greg",
       "title": "Portal Pulse",
       "url": "https://gregpuzzles1.github.io/codevember-2026/29/",
       "source": "https://github.com/gregpuzzles1/codevember-2026/tree/main/29",
       "day": 29,
       "image": "https://gregpuzzles1.github.io/codevember-2026/29/social-preview.png"
+    },
+    {
+      "creator": "tino",
+      "title": "Primitive Psychedelic Portal",
+      "url": "https://tibaldo.neocities.org/chavin/7/",
+      "source": "https://x.com/tinotibaldo/status/2127924990024597834",
+      "day": 29,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127924394332672000/img/alNr5OpQZfxeG2Sh.jpg?name=large"
     },
     {
       "creator": "pwd",
@@ -3282,6 +3354,22 @@
       "source": "https://github.com/AndrewVoirol/codevember-2026/tree/HEAD/30-dissolve",
       "day": 30,
       "image": "https://raw.githubusercontent.com/AndrewVoirol/codevember-2026/HEAD/screenshots/day-30-dissolve-initial.png"
+    },
+    {
+      "creator": "drschizzo",
+      "title": "Cette page, sous l’eau",
+      "url": "https://drschizzo.github.io/Codevember/dissolve/explainer.html",
+      "source": "https://drschizzo.github.io/Codevember/",
+      "day": 30,
+      "image": "https://drschizzo.github.io/Codevember/home/dissolve-scene.jpg"
+    },
+    {
+      "creator": "lars",
+      "title": "Dissolve",
+      "url": "https://larsberg.github.io/2026-codevember-30-dissolve/",
+      "source": "https://x.com/laserberg/status/2127865378663747629",
+      "day": 30,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2127865304076136448/img/Y_lOhGnXeYjihRgc.jpg?name=large"
     },
     {
       "creator": "greg",
@@ -3789,14 +3877,17 @@
     }
   ],
   "dailyUpdates": {
-    "date": "2026-12-01",
+    "date": "2026-12-02",
     "themes": [
-      "23",
+      "19",
+      "24",
+      "25",
+      "26",
+      "27",
       "28",
       "29",
-      "30",
-      "free"
+      "30"
     ]
   },
-  "updated": "2026-12-01"
+  "updated": "2026-12-02"
 }
