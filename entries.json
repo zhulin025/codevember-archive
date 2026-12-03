@@ -1339,6 +1339,13 @@
       "url": "https://tibaldo.neocities.org/chavin/7/",
       "source": "https://x.com/tinotibaldo/status/2127924990024597834",
       "image": "https://pbs.twimg.com/amplify_video_thumb/2127924394332672000/img/alNr5OpQZfxeG2Sh.jpg?name=large"
+    },
+    {
+      "creator": "sparxcrossroads",
+      "title": "Tree Sparrow — Feather remix after Theo Tillberg",
+      "day": 12,
+      "url": "https://github.com/sparxcrossroads/codevember-feather",
+      "source": "https://github.com/sparxcrossroads/codevember-feather/blob/main/README.md"
     }
   ],
   "creators": {
@@ -1393,6 +1400,10 @@
       "name": "Zirko Mirko",
       "handle": "ZirkoMirko",
       "url": "https://x.com/ZirkoMirko"
+    },
+    "sparxcrossroads": {
+      "name": "sparxcrossroads",
+      "url": "https://github.com/sparxcrossroads"
     }
   }
 }

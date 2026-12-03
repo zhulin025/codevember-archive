@@ -193,6 +193,10 @@
       "name": "Zirko Mirko",
       "handle": "ZirkoMirko",
       "url": "https://x.com/ZirkoMirko"
+    },
+    "sparxcrossroads": {
+      "name": "sparxcrossroads",
+      "url": "https://github.com/sparxcrossroads"
     }
   },
   "works": [
@@ -555,6 +559,14 @@
       "source": "https://codevember-2026.felixmartinez.dev/",
       "day": 3,
       "image": "https://codevember-2026.felixmartinez.dev/assets/thumbnail-640-DH4oOn41.webp"
+    },
+    {
+      "creator": "pwd",
+      "title": "Melt",
+      "url": "https://dasprinzip.com/codevember2026/03-melt.html",
+      "source": "https://x.com/_pwd_/status/2128137504779899052",
+      "day": 3,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128137014822227969/img/fE5WuoYfY4sGQzx5.jpg?name=large"
     },
     {
       "creator": "diego",
@@ -1560,7 +1572,7 @@
       "creator": "gregory",
       "title": "Feather",
       "url": "https://grgrdvrt.com/works/codevember-2026/12_feather/",
-      "source": "https://x.com/grgrdvrt/status/2120881818094444762",
+      "source": "https://grgrdvrt.com/works/codevember-2026/",
       "day": 12,
       "image": "https://pbs.twimg.com/amplify_video_thumb/2120880178603732992/img/rizkpVpzpfRDg0QY.jpg?name=large"
     },
@@ -1627,6 +1639,13 @@
       "source": "https://github.com/Aishwary2004Gupta/codevember-2026/tree/main/12",
       "day": 12,
       "image": "https://aishwary2004gupta.github.io/codevember-2026/12/peacock-open.png"
+    },
+    {
+      "creator": "sparxcrossroads",
+      "title": "Tree Sparrow — Feather remix after Theo Tillberg",
+      "url": "https://github.com/sparxcrossroads/codevember-feather",
+      "source": "https://github.com/sparxcrossroads/codevember-feather/blob/main/README.md",
+      "day": 12
     },
     {
       "creator": "mrdoob",
@@ -2884,6 +2903,14 @@
       "image": "https://adamwebsite.com/codevember/share/24-nest.jpg"
     },
     {
+      "creator": "akella",
+      "title": "Nest",
+      "url": "https://akella.github.io/codevember-2026/24/",
+      "source": "https://akella.github.io/codevember-2026/",
+      "day": 24,
+      "image": "https://akella.github.io/codevember-2026/24/cover.jpg"
+    },
+    {
       "creator": "theo",
       "title": "Nest",
       "url": "https://ttillberg.github.io/codevember-2026/24/",
@@ -3357,7 +3384,7 @@
     },
     {
       "creator": "drschizzo",
-      "title": "Cette page, sous l’eau",
+      "title": "Cette page, dans l’eau",
       "url": "https://drschizzo.github.io/Codevember/dissolve/explainer.html",
       "source": "https://drschizzo.github.io/Codevember/",
       "day": 30,
@@ -3877,17 +3904,12 @@
     }
   ],
   "dailyUpdates": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "themes": [
-      "19",
-      "24",
-      "25",
-      "26",
-      "27",
-      "28",
-      "29",
-      "30"
+      "03",
+      "12",
+      "24"
     ]
   },
-  "updated": "2026-12-02"
+  "updated": "2026-12-03"
 }
