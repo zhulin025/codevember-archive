@@ -697,6 +697,14 @@
       "image": "https://codevember-2026.felixmartinez.dev/assets/thumbnail-640-CycYw0-9.webp"
     },
     {
+      "creator": "pwd",
+      "title": "Tangle",
+      "url": "https://dasprinzip.com/codevember2026/04-tangle.html",
+      "source": "https://x.com/_pwd_/status/2128494038231712058",
+      "day": 4,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128493798418223104/img/QVRUTKskxmbUDxZX.jpg?name=large"
+    },
+    {
       "creator": "diego",
       "title": "Spaghetti Code",
       "url": "https://diegomarcos.com/vibecodevember/tangle/",
@@ -3015,6 +3023,14 @@
       "image": "https://adamwebsite.com/codevember/share/25-veil.jpg"
     },
     {
+      "creator": "theo",
+      "title": "Veil",
+      "url": "https://ttillberg.github.io/codevember-2026/25/",
+      "source": "https://ttillberg.github.io/codevember-2026/",
+      "day": 25,
+      "image": "https://ttillberg.github.io/codevember-2026/25/screengrab.png"
+    },
+    {
       "creator": "vipin",
       "title": "Veil",
       "url": "https://codevember-26.vercel.app/days/25-veil/",
@@ -3247,6 +3263,14 @@
       "image": "https://ttillberg.github.io/codevember-2026/28/screengrab.png"
     },
     {
+      "creator": "vipin",
+      "title": "Hive",
+      "url": "https://codevember-26.vercel.app/days/28-hive/",
+      "source": "https://codevember-26.vercel.app/",
+      "day": 28,
+      "image": "https://codevember-26.vercel.app/thumbs/28.jpg"
+    },
+    {
       "creator": "andrew",
       "title": "Hive",
       "url": "https://codevember-2026.vercel.app/28-hive/",
@@ -3373,6 +3397,14 @@
       "source": "https://x.com/ajc_builds/status/2127568989387977179",
       "day": 30,
       "image": "https://adamwebsite.com/codevember/share/30-dissolve.jpg"
+    },
+    {
+      "creator": "theo",
+      "title": "Dissolve",
+      "url": "https://ttillberg.github.io/codevember-2026/30/",
+      "source": "https://ttillberg.github.io/codevember-2026/",
+      "day": 30,
+      "image": "https://ttillberg.github.io/codevember-2026/30/screengrab.png"
     },
     {
       "creator": "andrew",
@@ -3597,6 +3629,14 @@
       "source": "https://x.com/KarimBeyrouti/status/2126256422224805956",
       "theme": "Open All Night",
       "image": "https://pbs.twimg.com/amplify_video_thumb/2126255954622595072/img/M1EfZywfxAHSfy4X.jpg?name=large"
+    },
+    {
+      "creator": "karim",
+      "title": "Orb Weaver",
+      "url": "https://karimbeyrouti.github.io/26/12/04/orb-weaver",
+      "source": "https://x.com/KarimBeyrouti/status/2128811859113345197",
+      "theme": "Orb Weaver",
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2128805428507144193/img/Z6xhMrNDS85w2AzT.jpg?name=large"
     },
     {
       "creator": "karim",
@@ -3904,12 +3944,14 @@
     }
   ],
   "dailyUpdates": {
-    "date": "2026-12-03",
+    "date": "2026-12-04",
     "themes": [
-      "03",
-      "12",
-      "24"
+      "04",
+      "25",
+      "28",
+      "30",
+      "free"
     ]
   },
-  "updated": "2026-12-03"
+  "updated": "2026-12-04"
 }
