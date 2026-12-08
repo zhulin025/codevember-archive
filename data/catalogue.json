@@ -2511,6 +2511,14 @@
       "image": "https://pbs.twimg.com/amplify_video_thumb/2123946169676222464/img/0bBw6wpd7H7Ceij4.jpg?name=large"
     },
     {
+      "creator": "mrdoob",
+      "title": "Cocoon",
+      "url": "https://mrdoob.github.io/codevember-2026/20/",
+      "source": "https://mrdoob.github.io/codevember-2026/",
+      "day": 20,
+      "image": "https://mrdoob.github.io/codevember-2026/20/preview.webp"
+    },
+    {
       "creator": "spite",
       "title": "Cocoon",
       "url": "https://spite.github.io/codevember-2026/20/",
@@ -3183,6 +3191,14 @@
       "image": "https://drschizzo.github.io/Codevember/home/anamorph-scene.jpg"
     },
     {
+      "creator": "frida",
+      "title": "Anamorph",
+      "url": "https://codevember.vercel.app/026/",
+      "source": "https://codevember.vercel.app/",
+      "day": 26,
+      "image": "https://codevember.vercel.app/thumbs/026.jpg"
+    },
+    {
       "creator": "lars",
       "title": "Anamorph",
       "url": "https://larsberg.github.io/2026-codevember-26-anamorph/",
@@ -3205,6 +3221,14 @@
       "source": "https://x.com/_pwd_/status/2126010425091178555",
       "day": 26,
       "image": "https://pbs.twimg.com/amplify_video_thumb/2126009743659450368/img/3gWHQVYLCW4uWaIc.jpg?name=large"
+    },
+    {
+      "creator": "diego",
+      "title": "Road Runner",
+      "url": "https://diegomarcos.com/vibecodevember/anamorph/",
+      "source": "https://x.com/dmarcos/status/2130088099099369898",
+      "day": 26,
+      "image": "https://pbs.twimg.com/amplify_video_thumb/2130087107045797888/img/qeDQWt8tn-WpO9Q0.jpg?name=large"
     },
     {
       "creator": "spite",
@@ -4000,13 +4024,11 @@
     }
   ],
   "dailyUpdates": {
-    "date": "2026-12-07",
+    "date": "2026-12-08",
     "themes": [
-      "05",
-      "26",
-      "29",
-      "30"
+      "20",
+      "26"
     ]
   },
-  "updated": "2026-12-07"
+  "updated": "2026-12-08"
 }
