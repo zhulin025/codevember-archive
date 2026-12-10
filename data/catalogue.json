@@ -284,7 +284,7 @@
       "creator": "gregory",
       "title": "Fold",
       "url": "https://grgrdvrt.com/works/codevember-2026/01_fold/",
-      "source": "https://x.com/grgrdvrt/status/2117302342869475503",
+      "source": "https://grgrdvrt.com/works/codevember-2026/",
       "day": 1,
       "image": "https://pbs.twimg.com/amplify_video_thumb/2117300988306477056/img/S6YLGti4GyVr-taY.jpg?name=large"
     },
@@ -412,7 +412,7 @@
       "creator": "gregory",
       "title": "Shatter",
       "url": "https://grgrdvrt.com/works/codevember-2026/02_shatter/",
-      "source": "https://x.com/grgrdvrt/status/2118017556820930910",
+      "source": "https://grgrdvrt.com/works/codevember-2026/",
       "day": 2,
       "image": "https://pbs.twimg.com/amplify_video_thumb/2118017290570489856/img/dDclM5j2Vamlws8V.jpg?name=large"
     },
@@ -668,7 +668,7 @@
       "creator": "gregory",
       "title": "Tangle",
       "url": "https://grgrdvrt.com/works/codevember-2026/04_tangle/",
-      "source": "https://x.com/grgrdvrt/status/2118030302627107188",
+      "source": "https://grgrdvrt.com/works/codevember-2026/",
       "day": 4,
       "image": "https://pbs.twimg.com/amplify_video_thumb/2118029788698796033/img/aFucBfEJkdSoSBhc.jpg?name=large"
     },
@@ -796,7 +796,7 @@
       "creator": "gregory",
       "title": "Moss",
       "url": "https://grgrdvrt.com/works/codevember-2026/05_moss/",
-      "source": "https://x.com/grgrdvrt/status/2118462864864497867",
+      "source": "https://grgrdvrt.com/works/codevember-2026/",
       "day": 5,
       "image": "https://pbs.twimg.com/media/HWZI3GKX0AAWthA.jpg?name=large"
     },
@@ -908,7 +908,7 @@
       "creator": "gregory",
       "title": "Orrery",
       "url": "https://grgrdvrt.com/works/codevember-2026/06_orrery/",
-      "source": "https://x.com/grgrdvrt/status/2118734949561798749",
+      "source": "https://grgrdvrt.com/works/codevember-2026/",
       "day": 6,
       "image": "https://pbs.twimg.com/media/HWdBQiOX0AAhO51.jpg?name=large"
     },
@@ -1028,7 +1028,7 @@
       "creator": "gregory",
       "title": "Hollow",
       "url": "https://grgrdvrt.com/works/codevember-2026/07_hollow/",
-      "source": "https://x.com/grgrdvrt/status/2120529651890057698",
+      "source": "https://grgrdvrt.com/works/codevember-2026/",
       "day": 7,
       "image": "https://pbs.twimg.com/amplify_video_thumb/2120529146417717248/img/6cj7RUMc0hl5WpmM.jpg?name=large"
     },
@@ -1364,7 +1364,7 @@
       "creator": "gregory",
       "title": "Caustic",
       "url": "https://grgrdvrt.com/works/codevember-2026/10_caustics/",
-      "source": "https://x.com/grgrdvrt/status/2120434116651041190",
+      "source": "https://grgrdvrt.com/works/codevember-2026/",
       "day": 10,
       "image": "https://pbs.twimg.com/media/HW1K1BfWgAA2rFT.jpg?name=large"
     },
@@ -1588,7 +1588,7 @@
       "creator": "gregory",
       "title": "Feather",
       "url": "https://grgrdvrt.com/works/codevember-2026/12_feather/",
-      "source": "https://x.com/grgrdvrt/status/2120881818094444762",
+      "source": "https://grgrdvrt.com/works/codevember-2026/",
       "day": 12,
       "image": "https://pbs.twimg.com/amplify_video_thumb/2120880178603732992/img/rizkpVpzpfRDg0QY.jpg?name=large"
     },
@@ -1747,7 +1747,7 @@
       "creator": "gregory",
       "title": "Labyrinth",
       "url": "https://grgrdvrt.com/works/codevember-2026/13_labyrinth/",
-      "source": "https://x.com/grgrdvrt/status/2121503378836464092",
+      "source": "https://grgrdvrt.com/works/codevember-2026/",
       "day": 13,
       "image": "https://pbs.twimg.com/amplify_video_thumb/2121502665527951360/img/vxi2hRAeidXEOkOu.jpg?name=large"
     },
@@ -2242,7 +2242,7 @@
       "creator": "gregory",
       "title": "Kelp",
       "url": "https://grgrdvrt.com/works/codevember-2026/17_kelp/",
-      "source": "https://x.com/grgrdvrt/status/2122796774075318593",
+      "source": "https://grgrdvrt.com/works/codevember-2026/",
       "day": 17,
       "image": "https://pbs.twimg.com/amplify_video_thumb/2122795847612059649/img/a1tts29p1ffiCKZr.jpg?name=large"
     },
@@ -3255,6 +3255,14 @@
       "image": "https://adamwebsite.com/codevember/share/27-burrow.jpg"
     },
     {
+      "creator": "akella",
+      "title": "Burrow",
+      "url": "https://akella.github.io/codevember-2026/27/",
+      "source": "https://akella.github.io/codevember-2026/",
+      "day": 27,
+      "image": "https://akella.github.io/codevember-2026/27/cover.jpg"
+    },
+    {
       "creator": "theo",
       "title": "Burrow",
       "url": "https://ttillberg.github.io/codevember-2026/27/",
@@ -4032,10 +4040,10 @@
     }
   ],
   "dailyUpdates": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "themes": [
-      "21"
+      "27"
     ]
   },
-  "updated": "2026-12-09"
+  "updated": "2026-12-10"
 }
