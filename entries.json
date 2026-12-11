@@ -1378,6 +1378,13 @@
       "url": "https://diegomarcos.com/vibecodevember/anamorph/",
       "source": "https://x.com/dmarcos/status/2130088099099369898",
       "image": "https://pbs.twimg.com/amplify_video_thumb/2130087107045797888/img/qeDQWt8tn-WpO9Q0.jpg?name=large"
+    },
+    {
+      "creator": "diego",
+      "title": "Burrow",
+      "day": 27,
+      "url": "https://diegomarcos.com/vibecodevember/burrow/",
+      "source": "https://github.com/dmarcos/vibecodevember/tree/master/burrow"
     }
   ],
   "creators": {

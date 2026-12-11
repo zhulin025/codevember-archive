@@ -3319,6 +3319,13 @@
       "image": "https://pbs.twimg.com/amplify_video_thumb/2126271102112407552/img/oH5-kGZspawOdrIR.jpg?name=large"
     },
     {
+      "creator": "diego",
+      "title": "Burrow",
+      "url": "https://diegomarcos.com/vibecodevember/burrow/",
+      "source": "https://github.com/dmarcos/vibecodevember/tree/master/burrow",
+      "day": 27
+    },
+    {
       "creator": "spite",
       "title": "Hive",
       "url": "https://spite.github.io/codevember-2026/28/",
@@ -3333,6 +3340,14 @@
       "source": "https://x.com/ajc_builds/status/2126760474314412118",
       "day": 28,
       "image": "https://adamwebsite.com/codevember/share/28-hive.jpg"
+    },
+    {
+      "creator": "akella",
+      "title": "Hive",
+      "url": "https://akella.github.io/codevember-2026/28/",
+      "source": "https://akella.github.io/codevember-2026/",
+      "day": 28,
+      "image": "https://akella.github.io/codevember-2026/28/cover.jpg"
     },
     {
       "creator": "theo",
@@ -4040,10 +4055,11 @@
     }
   ],
   "dailyUpdates": {
-    "date": "2026-12-10",
+    "date": "2026-12-11",
     "themes": [
-      "27"
+      "27",
+      "28"
     ]
   },
-  "updated": "2026-12-10"
+  "updated": "2026-12-11"
 }
